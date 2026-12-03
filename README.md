@@ -4,7 +4,7 @@ Sistema web para controle de acervo, empréstimos, devoluções e cadastro de le
 
 O foco principal do sistema é facilitar o trabalho diário dos usuários no balcão, com atenção especial à acessibilidade para pessoas com baixa visão (navegação completa por teclado, modo de alto contraste e leitura por voz).
 
-**Link do protótipo:** `[LINK-DA-VERCEL]`
+**Link do protótipo:** `https://acessabib.vercel.app`
 
 ## O que o sistema faz
 
